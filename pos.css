@@ -1,0 +1,36 @@
+div{
+    height: 50px;
+    width: 150px;
+    border: 2px solid black;
+    display: inline-block;
+}
+body{
+    text-align: center;
+}
+#flexbox{
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-direction: reverse;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+}
+#box3{
+    background-color: aqua;
+    height: 200px;
+   
+}
+#box2{
+    background-color: gray;
+}
+#box1{
+    background-color: greenyellow;
+}
+#box4{
+    background-color: yellow;
+    height: 75px;
+}
+#box5{
+    background-color: cadetblue;
+}

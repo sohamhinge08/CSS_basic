@@ -1,0 +1,28 @@
+.container{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+}
+li{
+    list-style-type: none;
+    display: inline;
+}
+a{
+    text-decoration: none;
+    color: black;
+    background-color: aqua;
+}
+.outer{
+    height: 400px;
+    width: 400px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    align-self: flex-start;
+}
